@@ -12,7 +12,7 @@ Ellenőrző összegek és egy ellenőrző szkript ahhoz a programhoz, amit a já
 4. A végén az „Elküldött adatok megnézése” gomb megnyitja a teljes jelentést. Fájlba is mentheted.
 5. Kilép. Nem telepíti magát, nem indul a Windowszal, és nem marad a háttérben.
 
-**Ezeket olvassa:** milyen programok futottak, mit töröltek vagy neveztek át; a meghajtókon lévő fájlok neve és típusa, valamint a programok, szkriptek és tömörített fájlok tartalma, ismert cheatek után; a játék saját fájljai, modjai, texture packjai és naplói; a futó játék memóriája; Windows beállítások, eszközök, driverek, eseménynaplók; az egérprogramok makrói; van-e VPN program a gépen; Steam és Discord fiókok azonosítója és neve, a Rockstar-fiók azonosítója és a játékban használt név; a böngésző előzményeiből az ismert cheat oldalak.
+**Ezeket olvassa:** milyen programok futottak, mit töröltek vagy neveztek át; összeomlási jelentéseket, a tűzfal, a Defender és a videókártya programlistáit, és hogy milyen programokat és tömörített fájlokat nyitottak meg; mi indul a Windowszal; a meghajtókon lévő fájlok neve és típusa, valamint a programok, szkriptek és tömörített fájlok tartalma, ismert cheatek után; a játék saját fájljai, modjai, texture packjai és naplói; a futó játék memóriája; Windows beállítások, eszközök, driverek, eseménynaplók; az egérprogramok makrói; van-e VPN program a gépen; Steam és Discord fiókok azonosítója és neve, a Rockstar-fiók azonosítója és a játékban használt név; a böngésző előzményeiből az ismert cheat oldalak.
 
 **A jelentésben** a találatok vannak, nem a fájljaid. A Windows felhasználóneved helyére `user1` kerül. A hardverazonosítók csak sózott hash formában mennek ki. Képernyőkép csak akkor készül, ha a szerver kérte, és ezt az elfogadás előtt kiírja.
 

@@ -12,7 +12,7 @@ Checksums and a verification script for the program that players run when a Five
 4. At the end, the "View the data that was sent" button opens the full report. You can save it to a file.
 5. It exits. It does not install itself, does not start with Windows and does not stay in the background.
 
-**It reads:** which programs ran, were deleted or were renamed; file names and types on the drives, and the content of programs, scripts and archives when searching for known cheats; the game's own files, mods, texture packs and logs; the memory of the running game; Windows settings, devices, drivers and event logs; macros in mouse software; whether a VPN program is present; Steam and Discord account IDs and names, the Rockstar account ID, and the name used in the game; visits to known cheat sites in the browser history.
+**It reads:** which programs ran, were deleted or were renamed; crash reports, the program lists of the firewall, Defender and the graphics card, and which programs and archives were opened; what starts with Windows; file names and types on the drives, and the content of programs, scripts and archives when searching for known cheats; the game's own files, mods, texture packs and logs; the memory of the running game; Windows settings, devices, drivers and event logs; macros in mouse software; whether a VPN program is present; Steam and Discord account IDs and names, the Rockstar account ID, and the name used in the game; visits to known cheat sites in the browser history.
 
 **The report contains** the findings, not your files. Your Windows username is replaced with `user1`. Hardware IDs are only sent as salted hashes. A screenshot is taken only if the server asked for it, and the program tells you before you accept.
 
